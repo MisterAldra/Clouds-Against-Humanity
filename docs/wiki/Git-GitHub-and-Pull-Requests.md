@@ -94,7 +94,7 @@ Because then it gets the same treatment as the code: a diff you can read, a chec
 
 You do not need write access. The path is the same as for any open-source project:
 
-1. **Fork** the repository (your own copy under your account, via the Fork button).
+1. **Fork** the repository (your own copy under your account, via the Fork button). Changing some things to my own repo instead of the OG repo.
 2. Edit the page under `docs/wiki/` in your fork, either in the web editor or by cloning it.
 3. Open a pull request from your fork to this repository. Say what you changed and why in the description.
 4. CI runs. If secret scanning or formatting complains, fix it and push again.
